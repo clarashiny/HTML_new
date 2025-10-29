@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <style>
+      *
+      {
+        box-sizing: border-box;
+      }
+       body
+       {
+        margin: auto;
+       }
+       
+        .Home
+        {
+            background-image: url(https://img.pikbest.com/backgrounds/20241215/abstract-blue-background-with-some-smooth-lines-in-it--28see-more-my-portfolio-29_11256315.jpg!bw700); 
+            background-size: cover;
+            height: 100vh;
+            
+           
+        }
+        header
+        {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 700;
+            margin-left: 80px; 
+            color: rgb(7, 44, 72);
+            font-size: x-large;
+           
+           
+            
+        }
+        nav a
+        {
+            text-decoration: none;
+            margin: 50px; 
+            margin-left: 30px;
+            
+            font-weight: 800;
+            color: rgb(7, 44, 72) ;
+            /* display: flex; */
+            /* flex-direction: column; */
+            font-size: large;
+            
+           
+         }
+         .pic
+         {
+           
+           margin-left: 400px; 
+           margin-top: 200px; 
+           font-size: larger;
+           color: rgb(7, 44, 72);
+         
+         }
+         div .img1
+         {
+            margin-right: 350px;
+            margin-bottom: 50px;
+            border: 2px solid blue;
+            border-radius: 50%;
+        
+         }
+        .in
+         {
+           margin-left: 10px;
+           border: 1px solid rgb(63, 63, 137);
+
+           border-radius: 50%;
+           
+         }
+         .f
+         {
+            margin-left: 10px;
+            margin-top: 100px;
+           border: 1px solid rgb(63, 63, 137);
+           border-radius: 50%;
+         }
+         .t
+         {
+            margin-left: 10px;
+           border: 1px solid rgb(63, 63, 137);
+           border-radius: 50%;
+         }
+         .cv
+         {
+            background-color: rgb(36, 198, 198);
+            font-weight: 600;
+            color:rgb(7, 44, 72);
+            border: 1px solid rgb(36, 36, 187);
+            border-radius: 10px;
+            margin-left: 10px;
+            margin-top: 35px;
+            padding: 5px;
+            padding-inline: 10px;
+            cursor: pointer;
+         }
+         .About {
+            background-image: url(https://img.pikbest.com/backgrounds/20241215/abstract-blue-background-with-some-smooth-lines-in-it--28see-more-my-portfolio-29_11256315.jpg!bw700); 
+            /* background-color: #1ac5ec; */
+            background-size: cover;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color:rgb(7, 44, 72) ;
+            font-size: large;
+            border-bottom: 1px solid blue;
+         }
+         
+          div .img2 
+         {
+           
+           width: 150px;
+           height: 150px;
+            border: 2px solid blue;
+            border-radius: 40%;
+        
+         }
+         .Aboutme
+         {
+            
+            margin: 0 auto;
+            align-items: center;
+            
+            font-size: 25px;
+            letter-spacing: 1px; 
+           
+            text-transform: capitalize;
+            margin-bottom: 100px; 
+            color: rgb(56, 1, 82);
+         } 
+        
+         button
+         {
+           background-color: rgb(4, 63, 241);
+           color: rgb(203, 226, 231);
+           border: 2px solid rgb(3, 3, 121);
+           border-radius: 20px;
+           padding: 13px 15px;
+           font-size: medium;
+           margin-top: 60px;
+           font-weight: bold;
+          
+         }
+         .Skills
+         {
+            background-image: url(https://img.pikbest.com/backgrounds/20241215/abstract-blue-background-with-some-smooth-lines-in-it--28see-more-my-portfolio-29_11256315.jpg!bw700); 
+            background-size: cover;
+            height: 100vh;
+            display: grid;
+         }
+          .h1
+          { 
+           color: rgb(1, 22, 68);
+           margin-top: 50px;
+           margin-left: 200px;
+           font-size: large;
+          }
+            
+
+         
+         .skill
+         {
+          margin-left: 200px;
+          margin-bottom: 150px;
+          display: flex;
+          align-items: start;
+          /* justify-content: space-between; */
+          gap: 50px;
+          color: rgb(17, 2, 50);
+          
+         }
+         
+         .box1
+         {
+          border: 2px solid blue;
+          width: 150px;
+          height: 200px;
+          border-radius: 20px;
+          padding: 20px;
+          /* text-align: center; */
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: larger;
+          background:linear-gradient(45deg,rgb(1, 108, 150),rgb(133, 223, 202),rgb(1, 108, 150),rgb(133, 223, 202),rgb(1, 108, 150) );
+         }
+
+         .box2
+         {
+          border: 2px solid blue;
+          width: 150px;
+          height: 200px;
+          border-radius: 20px;
+          padding: 20px;
+          /* text-align: center; */
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: larger;
+          background:linear-gradient(45deg,rgb(1, 108, 150),rgb(133, 223, 202),rgb(1, 108, 150),rgb(133, 223, 202),rgb(1, 108, 150) );
+         }
+         
+          .box3
+         {
+          border: 2px solid blue;
+          width: 150px;
+          height: 200px;
+          border-radius: 20px;
+          padding: 20px;
+          /* text-align: center; */
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: larger;
+          background:linear-gradient(45deg,rgb(1, 108, 150),rgb(133, 223, 202),rgb(1, 108, 150),rgb(133, 223, 202),rgb(1, 108, 150) );
+         }
+
+         .box4
+         {
+          border: 2px solid blue;
+          width: 150px;
+          height: 200px;
+          border-radius: 20px;
+          padding: 20px;
+          /* text-align: center; */
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: larger;
+          background:linear-gradient(45deg,rgb(1, 108, 150),rgb(133, 223, 202),rgb(1, 108, 150),rgb(133, 223, 202),rgb(1, 108, 150) );
+         }
+
+         .box5
+         {
+          border: 2px solid blue;
+          width: 150px;
+          height: 200px;
+          border-radius: 20px;
+          padding: 20px;
+          /* text-align: center; */
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: larger;
+         background:linear-gradient(45deg,rgb(1, 108, 150),rgb(133, 223, 202),rgb(1, 108, 150),rgb(133, 223, 202),rgb(1, 108, 150) );
+         }
+         
+         .Project
+         {
+          background-image: url(https://img.pikbest.com/backgrounds/20241215/abstract-blue-background-with-some-smooth-lines-in-it--28see-more-my-portfolio-29_11256315.jpg!bw700); 
+          background-size: cover;
+          height: 120vh;
+          display: grid;
+          
+         }
+         .pro
+         {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 100px;
+           margin-bottom: 200px; 
+           margin-top: 100px;
+          
+         
+
+         }
+         .i1
+         {
+          width: 150px;
+          height: 150px;
+          border-radius: 10px;
+          border-style:double;
+          box-shadow: 2px 4px 10px;
+         }
+         
+         .i2
+         {
+          width: 150px;
+          height: 150px;
+          border-radius: 10px;
+          border-style:double;
+          box-shadow: 2px 4px 10px;
+         }
+         .i3
+         {
+          width: 150px;
+          height: 150px;
+          border-radius: 10px;
+          border-style:double;
+          box-shadow: 2px 4px 10px;
+         }
+
+         .pro1
+         {
+           border: 2px solid blue;
+           background-color: rgb(75, 224, 212);
+           border-radius: 20px;
+           
+           padding: 10px;
+           text-align: center;
+           width: 300px;
+           height: 350px;
+           box-sizing: border-box;
+           color: rgb(41, 1, 90);
+            margin-bottom: 200px;
+           
+         }
+          .pro2
+         {
+           border: 2px solid blue;
+           
+           background-color: rgb(75, 224, 212);
+           border-radius: 20px;
+           padding: 10px;
+           text-align: center;
+           width: 300px;
+           height: 350px;
+           box-sizing: border-box;
+           color: rgb(41, 1, 90);
+           margin-bottom: 200px;
+          
+         }
+
+          .pro3
+         {
+           border: 2px solid blue;
+           background-color: rgb(75, 224, 212);
+           border-radius: 20px;
+           /* padding: 10px; */
+           text-align: center;
+           width: 300px;
+           height: 350px;
+           /* border-top-left-radius: 100%; */
+           /* border-top-right-radius: 100% ; */
+           color: rgb(41, 1, 90);
+            margin-bottom: 200px;
+         }
+         .Project h1{
+          color: rgb(20, 1, 103);
+          margin-left: 200px;
+          margin-top: 60px;
+         }
+         .Contact
+         {
+           background-image: url(https://img.pikbest.com/backgrounds/20241215/abstract-blue-background-with-some-smooth-lines-in-it--28see-more-my-portfolio-29_11256315.jpg!bw700); 
+            background-size: cover;
+            height: 100vh;
+            display: flex; 
+            
+         }
+         .connect
+         {
+          display: flex; 
+          width: 1000px;
+          height: 400px;
+          padding: 20px;
+          border: 5px double rgb(1, 20, 87);
+          border-radius: 8px;
+          align-items: center; 
+          justify-content: center; 
+          margin-top: 200px;
+          margin-right: 100px;
+          /* flex-wrap: wrap; */
+          /* margin-bottom: 250px; */
+          column-gap: 10px;
+          color:  rgb(41, 1, 90);
+          font-size: xx-large;background:linear-gradient(45deg,rgb(1, 108, 150),rgb(133, 223, 202),rgb(1, 108, 150),rgb(133, 223, 202),rgb(1, 108, 150) );
+
+
+
+         }
+         
+         
+         .Contact h1{
+          margin-left: 200px;
+          margin: 100px;
+          color:rgb(41, 1, 90) ;
+         }
+
+         input
+         {
+          background-color: aqua;
+          border: 2px solid blue;
+          border-radius: 10px;
+          height: 50px;
+         }
+         textarea
+         {
+           background-color: aqua;
+          border: 2px solid blue;
+          border-radius: 10px;
+          height: 100px;
+         }
+         
+         
+
+    </style>
+</head>
+<body>
+    <div>
+        <div class="Home">
+            <header>
+         <h1>PortFolio</h1>
+        <!-- <a class="port" href="#">PortFolio</a> -->
+                <nav >
+                  <a href="#">Home</a>
+                  <a href="#">About Me</a>
+                  <a href="#">Skills</a> 
+                  <a href="#">Project</a>
+                  <a href="#">Contact</a>
+        
+                </nav>
+            </header>
+      
+    <section>
+        <div class="pic">
+            <!-- <img class="img1" style="float: right;" src="my website/shiny.jpg" width="250px" height="250px"> -->
+            <h1>Clara Shiny P</h1>
+            <h2> I'm a <span style="color: rgb(8, 8, 67); "><b><span style="color: crimson;">F</span>ull <span style="color: crimson;">S</span>tack <span style="color: crimson;">D</span>eveloper</b></span></h2>
+            
+  
+         <div class="a">
+            <a href="#" ><img class="in" src="data:image/png;base64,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" width="31px"></a>
+            <a href="#" ><img class="f" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJQAAACUCAMAAABC4vDmAAAAZlBMVEU6WJf///8wUZTw8vVWbKA2VpYANIbX3ekjSY+nsMmEkrdSaaD2+Prr7fM9WpgeRo5ecqTJzt2Yo8FJZJ69xNff4utCXprT1+Pk6O8OPYl0ha+ttcsALoQWQo2yu9Jrf6yPm7xkeak6nzmbAAAC10lEQVR4nO3c2W7iMBQGYC89xMZxTBaSFMrS93/JZkHT0okhIxyfSHN+cQESF5/iYMcLh/Ehqa0KkzHEZKbIJbddpGQjShulANPEGChlNJdWWjug9sYhi8aAK5O0U/WoJhOoLfedTECTDqgEVnGZxgAkwz1VCmzJz4iSW5Zqt5K2G5M5zZk1K2q8PlBKVilsxe+onBWrQ4mCra31+vZjq7rLKRQKhfJ3ugc3+JP+M7ZHKNE9t9X1227MW11nmCpQm43aFlWT7Ns2vUW2bVu9Iw1yQtWH455PJtlgiMB9HKp2WoSFcuacekU4KOG0fURCQMFp+4QUHwXq/IwUHSWy5rkpMgpgjikuClw+xxQXpYpZpqgocZlniokC5xlVMFFzGy8mCuqHQwsKKjvpuaZ4KMieji7xUWL2HRURpZL1ocTnfFM0lDuuECWedJxpU521Lgqtz+f8eIoycYCdfAQqjHNOjFFdYpAe//bag1IoS/bO/xxVbLA2EU7eIeaKtgoNzmfS71gmJg4e0x5xU0r5eqkL4qaUqjyoDzwTCM+PL0dZybihmKc/PyJuAEHpeZYqEG8pMB7UFhHl7REOa0RdEBc3xXbalH4Sah6KrxGV7laIkm+EItTMgLrLydN5ytKpqSxzQqrW9/EsdcqjnsxVLaACM3spajKLzJAJRShCEYpQhCIUoQhFqP8a1dq7+DZm7GRkvsxJMxA/o3zzPqO+vwTDa3y3zCYW3OXBZHQ6i5h+ZR0zZEIRilCEIhShCEUoQhGKUIQiFKEIRShCEYpQhCIUoQhFKEL9U0LubgVDhSz1FAYFZdCiWGFQ6srygCf9A6EqJgO2XxAUlJbxgCXpQqAyp1NmAxbvC4ESJefMynBlDgOgAJIOJWXahNqLfxnVF4Tk/ZWyNm3KMKUzX0X1pTP5gJK2u1jaiABFRl9CgVDl7b/63ZWS1rbc5gHKsb6Cysy1srejM1+urzRfq3E6jgAAAABJRU5ErkJggg==" width="30px"></a>
+            <a href="#" ><img class="t" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZP2zCRBxeiQJi5uZFLh_3E8_kWqe2Z2i8FQ&s" width="30px"></a>
+        </div>
+        <button class="cv">Download CV</button>
+    </section>
+    </div>
+    <!-- about me section -->
+    <section class="About">
+         
+        <div class="Aboutme"> 
+           <h2>About Me</h2>
+           <h3>Full Stack Developer</h3>
+           <img  class="img2" src="my website/shiny.jpg" width="250px" height="250px">
+            <p>
+          <b> <em> I'm Clara, a creative web developer who loves blending design and technology <br>to build engaging digital experience.<br>I enjoy building morden, responsive, and user-friendly web application using <br>MongoDB, Express, React, and NodeJs. </em></b>
+           
+            </p>
+            <button>Let's Chat</button>
+            
+        </div></div>
+    </section>
+    <!-- skills -->
+          <div class="Skills">
+            <div class="h1">
+               <h1>Skills</h1>
+             </div>
+
+            <div class="skill" >
+              <div class="box1">
+                <h3>HTTP</h3>
+              </div>
+
+              <div class="box2">
+                <h3>CSS</h3>
+              </div>
+
+              <div class="box3">
+                <h3>JavaScript</h3>
+              </div>
+
+              <div class="box4">
+                <h3>React</h3>
+              </div>
+
+              <div class="box5">
+                <h3>Node</h3>
+              </div>
+
+           </div>
+          </div>
+
+          <!-- project -->
+          <div class="Project">
+            <h1>Project</h1>
+           
+            <div class="pro">
+            
+            <div class="pro1">
+              <h3>Students List</h3>
+              <img class="i1" src="pics/tab.png" alt="not found">
+              <p>A simple web page created using HTML and CSS to display a list of student in a structured and attractive table format,It helps in veiwing and managing student details easyly.</p>
+            </div>
+
+            <div class="pro2">
+              <h3>RegistrationForm</h3>
+              <img class="i2" src="pics/reg.png">
+              <p>Desined a Registration form using HTML and CSS that collects user information with proper input fields and latout design. foced on clean form validation and user friendly structure.</p>
+            </div>
+
+            <div class="pro3">
+              <h3>Biography</h3>
+              <img class="i3" src="pics/bio.png">
+              <p> A personal biography webpage built to display information about an individual including Name, Education, and intrests, and photo in a well-formatted manner.</p>
+            </div>
+            
+          </div>
+
+          </div>
+
+          <div class="Contact">
+            <h1>Contact</h1>
+            <div class="connect">
+              <div class="name">
+                <label>Name :</label>
+                <input type="name" placeholder="your name" required/>
+              </div>
+
+              <div class="mail">
+                <label>Mail :</label>
+                <input type="mail" placeholder="your mail id" required/>
+              </div>
+              
+              <div class="sub">
+                <label>Subject :</label>
+                <input type="name" required/>
+              </div>
+               
+              
+              <div class="mess"> 
+                <label>Message :</label>
+                <textarea rows="5"></textarea>
+              </div><button>Send</button>
+              </div>
+             
+
+           
+
+          </div>
+           
+    
+</body>
+</html>
